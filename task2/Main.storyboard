@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Y6W-OH-hqX">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Game View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController id="Y6W-OH-hqX" customClass="GameViewController" customModule="task2" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="XnV-RO-O1P" userLabel="Result Container View">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="iFA-XO-leQ">
+                                        <rect key="frame" x="97.333333333333329" y="279" width="198.66666666666669" height="294.33333333333326"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="GAME OVER" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GLe-55-Ntl">
+                                                <rect key="frame" x="0.0" y="0.0" width="198.66666666666666" height="43"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="36"/>
+                                                <color key="textColor" systemColor="systemPinkColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Winner: Player" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2C7-65-Yh5">
+                                                <rect key="frame" x="25" y="93" width="148.66666666666666" height="28.666666666666671"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="24"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Final Score: 7" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oHi-Pt-sxP">
+                                                <rect key="frame" x="7.3333333333333428" y="171.66666666666669" width="183.66666666666666" height="38.333333333333343"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uy1-kF-WqM">
+                                                <rect key="frame" x="40.000000000000021" y="260" width="118.33333333333331" height="34.333333333333314"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="PLAY AGAIN"/>
+                                                <connections>
+                                                    <action selector="backToMenuTapped:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="glR-tD-yu7"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="iFA-XO-leQ" firstAttribute="centerY" secondItem="XnV-RO-O1P" secondAttribute="centerY" id="uAk-zk-4pt"/>
+                                    <constraint firstItem="iFA-XO-leQ" firstAttribute="centerX" secondItem="XnV-RO-O1P" secondAttribute="centerX" id="zIg-IG-nye"/>
+                                </constraints>
+                            </view>
+                            <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tEX-HP-Zrf" userLabel="Game Container View">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="jY8-Lj-euT">
+                                        <rect key="frame" x="99.000000000000014" y="302" width="195.33333333333337" height="248.33333333333337"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="60" translatesAutoresizingMaskIntoConstraints="NO" id="boi-kK-P4h">
+                                                <rect key="frame" x="12" y="0.0" width="171.33333333333334" height="103.33333333333333"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Round 1 / 10" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NG7-RA-poU">
+                                                        <rect key="frame" x="32.333333333333336" y="0.0" width="106.33333333333331" height="24"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalCentering" alignment="top" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="PRY-jW-MCM">
+                                                        <rect key="frame" x="0.0" y="84" width="171.33333333333334" height="19.333333333333329"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Score: 0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="86j-pX-YXv">
+                                                                <rect key="frame" x="0.0" y="0.0" width="60.666666666666664" height="19.333333333333332"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Score: 0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gT2-f2-54F">
+                                                                <rect key="frame" x="110.66666666666667" y="0.0" width="60.666666666666671" height="19.333333333333332"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="144" translatesAutoresizingMaskIntoConstraints="NO" id="v1k-jt-3J2">
+                                                <rect key="frame" x="0.0" y="153.33333333333331" width="195.33333333333334" height="95"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="45" translatesAutoresizingMaskIntoConstraints="NO" id="VVO-2t-OWp">
+                                                        <rect key="frame" x="0.0" y="0.0" width="25.666666666666668" height="95"/>
+                                                        <subviews>
+                                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="suit.spade.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="w4Y-eR-SKE">
+                                                                <rect key="frame" x="3.6666666666666714" y="0.66666666666666607" width="18.333333333333332" height="19.333333333333336"/>
+                                                            </imageView>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="A" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K2X-pO-tCb">
+                                                                <rect key="frame" x="4.9999999999999991" y="66.333333333333314" width="15.666666666666664" height="28.666666666666671"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="24"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="46" translatesAutoresizingMaskIntoConstraints="NO" id="GTq-px-w6a">
+                                                        <rect key="frame" x="169.66666666666669" y="0.0" width="25.666666666666657" height="95"/>
+                                                        <subviews>
+                                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="suit.heart.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="rZ5-HM-H1O">
+                                                                <rect key="frame" x="2.3333333333333144" y="1.9999999999999982" width="20.666666666666668" height="17.333333333333336"/>
+                                                            </imageView>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="10" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TO6-2g-Yj1">
+                                                                <rect key="frame" x="0.0" y="66.333333333333314" width="25.666666666666668" height="28.666666666666671"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="24"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="jY8-Lj-euT" firstAttribute="centerY" secondItem="tEX-HP-Zrf" secondAttribute="centerY" id="5OQ-nK-Hrg"/>
+                                    <constraint firstItem="jY8-Lj-euT" firstAttribute="centerX" secondItem="tEX-HP-Zrf" secondAttribute="centerX" id="PkE-bo-3Rd"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="e3X-bL-3wT" userLabel="Menu Container View">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="35" translatesAutoresizingMaskIntoConstraints="NO" id="78v-Gp-16C">
+                                        <rect key="frame" x="89.333333333333329" y="309" width="214.66666666666669" height="234.33333333333337"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CARD BATTLE" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BNd-84-tft">
+                                                <rect key="frame" x="0.0" y="0.0" width="214.66666666666666" height="40.666666666666664"/>
+                                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="34"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter your name..." textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="fea-3P-l1u">
+                                                <rect key="frame" x="34.333333333333343" y="75.666666666666686" width="146" height="34"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                                <connections>
+                                                    <action selector="nameTextFieldChanged:" destination="Y6W-OH-hqX" eventType="editingChanged" id="jGb-Mg-xbI"/>
+                                                </connections>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Waiting for GPS..." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dy6-9z-Za5">
+                                                <rect key="frame" x="40.333333333333329" y="144.66666666666669" width="133.66666666666669" height="20.333333333333343"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gCz-2g-01r">
+                                                <rect key="frame" x="43.666666666666671" y="200" width="127.00000000000001" height="34.333333333333343"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="START GAME"/>
+                                                <connections>
+                                                    <action selector="startButtonTapped:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="gTz-qt-4Cw"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="78v-Gp-16C" firstAttribute="centerY" secondItem="e3X-bL-3wT" secondAttribute="centerY" id="I9N-h3-Z7n"/>
+                                    <constraint firstItem="78v-Gp-16C" firstAttribute="centerX" secondItem="e3X-bL-3wT" secondAttribute="centerX" id="aHi-qG-WIJ"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="XnV-RO-O1P" firstAttribute="top" secondItem="5EZ-qb-Rvc" secondAttribute="top" id="6dB-Gv-Jh0"/>
+                            <constraint firstAttribute="bottom" secondItem="XnV-RO-O1P" secondAttribute="bottom" id="AKX-Zs-y9z"/>
+                            <constraint firstItem="tEX-HP-Zrf" firstAttribute="trailing" secondItem="vDu-zF-Fre" secondAttribute="trailing" id="Asd-eC-kGB"/>
+                            <constraint firstItem="XnV-RO-O1P" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="Be5-Fu-Fib"/>
+                            <constraint firstItem="tEX-HP-Zrf" firstAttribute="trailing" secondItem="vDu-zF-Fre" secondAttribute="trailing" id="E76-XH-xXo"/>
+                            <constraint firstItem="tEX-HP-Zrf" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="H6b-TX-cJX"/>
+                            <constraint firstItem="XnV-RO-O1P" firstAttribute="trailing" secondItem="vDu-zF-Fre" secondAttribute="trailing" id="NGO-dp-KrD"/>
+                            <constraint firstAttribute="bottom" secondItem="tEX-HP-Zrf" secondAttribute="bottom" id="Nfz-0C-pT3"/>
+                            <constraint firstItem="tEX-HP-Zrf" firstAttribute="top" secondItem="5EZ-qb-Rvc" secondAttribute="top" id="U1F-nv-sB0"/>
+                            <constraint firstItem="tEX-HP-Zrf" firstAttribute="top" secondItem="5EZ-qb-Rvc" secondAttribute="top" id="V8k-hO-35X"/>
+                            <constraint firstItem="tEX-HP-Zrf" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="WUO-do-qfh"/>
+                            <constraint firstItem="e3X-bL-3wT" firstAttribute="top" secondItem="5EZ-qb-Rvc" secondAttribute="top" id="a13-83-dWM"/>
+                            <constraint firstAttribute="bottom" secondItem="tEX-HP-Zrf" secondAttribute="bottom" id="oP7-uf-8R0"/>
+                            <constraint firstItem="e3X-bL-3wT" firstAttribute="trailing" secondItem="vDu-zF-Fre" secondAttribute="trailing" id="rOD-FJ-HhO"/>
+                            <constraint firstAttribute="bottom" secondItem="e3X-bL-3wT" secondAttribute="bottom" id="rZV-cC-O6b"/>
+                            <constraint firstItem="e3X-bL-3wT" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="uvP-p1-hPd"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="finalScoreLabel" destination="oHi-Pt-sxP" id="4Lz-af-9Zo"/>
+                        <outlet property="gameContainerView" destination="tEX-HP-Zrf" id="zWg-0E-B7X"/>
+                        <outlet property="locationStatusLabel" destination="dy6-9z-Za5" id="11I-kz-Ck8"/>
+                        <outlet property="menuContainerView" destination="e3X-bL-3wT" id="hlm-UU-Syt"/>
+                        <outlet property="nameTextField" destination="fea-3P-l1u" id="vNx-Jq-mST"/>
+                        <outlet property="pcCardSuitImage" destination="rZ5-HM-H1O" id="aCS-CK-QJ0"/>
+                        <outlet property="pcCardValueLabel" destination="TO6-2g-Yj1" id="hFo-mH-SJ4"/>
+                        <outlet property="pcScoreLabel" destination="86j-pX-YXv" id="heh-Ha-XVD"/>
+                        <outlet property="resultContainerView" destination="XnV-RO-O1P" id="Vx2-5C-clO"/>
+                        <outlet property="roundLabel" destination="NG7-RA-poU" id="FP4-Jy-f7n"/>
+                        <outlet property="startButton" destination="gCz-2g-01r" id="1yu-Ys-z7c"/>
+                        <outlet property="userCardSuitImage" destination="w4Y-eR-SKE" id="yhh-wP-uBU"/>
+                        <outlet property="userCardValueLabel" destination="K2X-pO-tCb" id="2T1-0g-Eqz"/>
+                        <outlet property="userScoreLabel" destination="gT2-f2-54F" id="PMo-Nc-XJ3"/>
+                        <outlet property="winnerNameLabel" destination="2C7-65-Yh5" id="RFV-kQ-HSz"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="138.1679389312977" y="130.98591549295776"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="suit.heart.fill" catalog="system" width="128" height="107"/>
+        <image name="suit.spade.fill" catalog="system" width="128" height="128"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

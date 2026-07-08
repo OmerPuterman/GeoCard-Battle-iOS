@@ -1,17 +1,20 @@
-//
-//  task2App.swift
-//  task2
-//
-//  Created by Omer Puterman on 08/07/2026.
-//
-
 import SwiftUI
 
 @main
 struct task2App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            StoryboardController()
+                .ignoresSafeArea()
         }
     }
+}
+
+struct StoryboardController: UIViewControllerRepresentable {
+    func makeUIViewController(context: Context) -> UIViewController {
+        let storyboard = UIStoryboard(name: "Main", bundle: nil)
+        return storyboard.instantiateInitialViewController()!
+    }
+    
+    func updateUIViewController(_ uiViewController: UIViewController, context: Context) {}
 }
